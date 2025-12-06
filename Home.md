@@ -4,4 +4,4 @@ Schematic flow of initial demo:
 
 ![alt](https://i.ibb.co/JWSKZcGP/GSEFlow.jpg)
 
-[Bigger version](https://i.ibb.co/JWSKZcGP/GSEFlow.jpg)
+[Bigger version](https://i.ibb.co/mrPGpR27/GSEFlow.jpg)
