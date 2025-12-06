@@ -1,0 +1,3 @@
+Welcome to the GSE wiki!
+
+![alt](https://imgshare.cc/api/image/proxy?id=s7ibfzwf&token=eyJpbWFnZUlkIjoiczdpYmZ6d2YiLCJ0aW1lc3RhbXAiOjE3NjUwMzA3MjU1OTMsInNpZ25hdHVyZSI6IjFjYjA4YmRlMDhiNDI0N2FjOTU3ODZhMmQ2YWExMGEyYmYwMDE0NTRhNGU2NGM3NTQ5MTg3NGFiMTVjODZjYmUifQ)
